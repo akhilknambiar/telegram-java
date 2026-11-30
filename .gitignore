@@ -25,3 +25,6 @@ replay_pid*
 
 # Maven build output
 target/
+
+# Compressor output (originals are kept; generated copies are disposable)
+compressed/

@@ -12,6 +12,8 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.compiler.release>17</maven.compiler.release>
         <junit.version>5.10.2</junit.version>
+        <thumbnailator.version>0.4.21</thumbnailator.version>
+        <metadata.extractor.version>2.22.0</metadata.extractor.version>
     </properties>
 
     <dependencies>
@@ -20,6 +22,18 @@
             <artifactId>junit-jupiter</artifactId>
             <version>${junit.version}</version>
             <scope>test</scope>
+        </dependency>
+        <!-- Quality-controlled JPEG encoding at full resolution; no external binaries. -->
+        <dependency>
+            <groupId>net.coobird</groupId>
+            <artifactId>thumbnailator</artifactId>
+            <version>${thumbnailator.version}</version>
+        </dependency>
+        <!-- Reads EXIF/ICC/XMP in tests; preservation itself uses pure-JDK segment copying. -->
+        <dependency>
+            <groupId>com.drewnoakes</groupId>
+            <artifactId>metadata-extractor</artifactId>
+            <version>${metadata.extractor.version}</version>
         </dependency>
     </dependencies>
 
@@ -40,7 +54,7 @@
                 <artifactId>exec-maven-plugin</artifactId>
                 <version>3.3.0</version>
                 <configuration>
-                    <mainClass>com.example.telegramjava.HelloWorld</mainClass>
+                    <mainClass>com.example.telegramjava.PhotoCompressor</mainClass>
                 </configuration>
             </plugin>
         </plugins>
