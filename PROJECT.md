@@ -20,13 +20,18 @@ scratch. Git is the changelog; this document is not.
 - Toolchain: Java 17, built with Maven (tested with Maven 3.8.7).
 - Source encoding is UTF-8.
 - Automated tests exist and verify the greeting value.
+- `README.md` is a complete front-page document describing the project (what it
+  is and that there is no Telegram API integration), its prerequisites
+  (JDK 17, Maven 3.8.7+), the build/test/run commands, the directory layout, and
+  key build facts. It is derived from, and kept consistent with, this single
+  source of truth; every statement in it matches this file and `pom.xml`.
 
 ## Directory layout
 
 ```
 telegram-java/
 ├── PROJECT.md                                   (this file)
-├── README.md                                    (short title only, unchanged)
+├── README.md                                    (complete front-page overview: description, prerequisites, build/test/run commands, layout)
 ├── pom.xml                                      (Maven build configuration)
 ├── .gitignore
 └── src/
