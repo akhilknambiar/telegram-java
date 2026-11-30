@@ -25,3 +25,7 @@ replay_pid*
 
 # Maven build output
 target/
+
+# Generated photo-compression output folders
+success/
+skipped/
